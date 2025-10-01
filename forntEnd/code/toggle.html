@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Password Toggle</title>
+</head>
+<body>
+<input type='password' id='pwd'>
+<input type='checkbox' onclick='togglePwd()'> Show Password
+<script>
+function togglePwd() {
+  let x = document.getElementById('pwd');
+  if(x.type === 'password') { x.type = 'text'; }
+  else { x.type = 'password'; }
+}
+</script>
+</body>
+</html>

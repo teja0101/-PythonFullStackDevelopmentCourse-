@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Real-time Validation</title>
+</head>
+<body>
+<form>
+  Email: <input type='text' id='email' onkeyup='validateEmail()'>
+  <span id='msg'></span>
+</form>
+<script>
+function validateEmail() {
+  let email = document.getElementById('email').value;
+  let msg = document.getElementById('msg');
+  let pattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+  if(email.match(pattern)) {
+    msg.innerHTML = 'Valid'; msg.style.color='green';
+  }
+  else { msg.innerHTML = 'Invalid'; msg.style.color='red'; }
+}
+</script>
+</body>
+</html>
